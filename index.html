@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <meta name="description" content="Personal portfolio" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="is-loading">
+    <div class="bg-glow" aria-hidden="true"></div>
+    <div class="bg-noise" aria-hidden="true"></div>
+
+    <div class="loader" aria-hidden="true">
+      <div class="hex">
+        <svg viewBox="0 0 120 140" aria-hidden="true">
+          <line class="hex-line" style="--seg: 1" x1="30" y1="10" x2="90" y2="10"></line>
+          <line class="hex-line" style="--seg: 2" x1="90" y1="10" x2="115" y2="70"></line>
+          <line class="hex-line" style="--seg: 3" x1="115" y1="70" x2="90" y2="130"></line>
+          <line class="hex-line" style="--seg: 4" x1="90" y1="130" x2="30" y2="130"></line>
+          <line class="hex-line" style="--seg: 5" x1="30" y1="130" x2="5" y2="70"></line>
+          <line class="hex-line" style="--seg: 6" x1="5" y1="70" x2="30" y2="10"></line>
+        </svg>
+        <span>N</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo nav-item" style="--delay: 1" href="#hero">NT</a>
+        <div class="nav-links">
+          <a class="nav-item" style="--delay: 2" href="#about">01. About</a>
+          <a class="nav-item" style="--delay: 3" href="#experience">02. Experience</a>
+          <a class="nav-item" style="--delay: 4" href="#work">03. Work</a>
+          <a class="nav-item" style="--delay: 5" href="#projects">04. Projects</a>
+          <a class="nav-item" style="--delay: 6" href="#contact">05. Contact</a>
+        </div>
+        <a class="nav-cta nav-item" style="--delay: 7" href="#" aria-label="Resume">
+          Resume
+        </a>
+      </nav>
+    </header>
+
+    <aside class="social">
+      <a href="https://github.com/Wafflesthechow" aria-label="GitHub">GH</a>
+      <a href="#" aria-label="LinkedIn">IN</a>
+      <a href="#" aria-label="X">X</a>
+      <span class="line"></span>
+    </aside>
+
+    <aside class="email">
+      <a href="mailto:hello@nicktsang.com">hello@nicktsang.com</a>
+      <span class="line"></span>
+    </aside>
+
+    <main>
+      <section id="hero" class="section hero">
+        <p class="eyebrow">Hi, my name is</p>
+        <h1>Nick Tsang.</h1>
+        <h2>Recent CS graduate building calm, fast web experiences.</h2>
+        <p class="lead">
+          I graduated in December 2024 and I am looking for my first full-time role. I enjoy
+          building clean, accessible interfaces and shipping products that feel polished and easy
+          to use. I am currently leveling up across the stack and looking for a team that values
+          thoughtful UI and reliable engineering.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#work">View my work</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="section-title">
+          <span class="section-count">01.</span>
+          <h3>About</h3>
+          <span class="section-line"></span>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I care about crafting digital products that feel calm, intentional, and easy to use.
+              My work blends product thinking, visual polish, and pragmatic engineering.
+            </p>
+            <p>
+              Recently, I have been focused on building responsive UI systems, better tooling, and
+              reliable performance across devices.
+            </p>
+            <ul class="stack">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Node.js</li>
+              <li>CSS</li>
+              <li>Figma</li>
+            </ul>
+          </div>
+          <div class="about-card">
+            <div class="portrait">
+              <span>Photo</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section reveal">
+        <div class="section-title">
+          <span class="section-count">02.</span>
+          <h3>Experience</h3>
+          <span class="section-line"></span>
+        </div>
+        <div class="tabs">
+          <div class="tab-list" role="tablist">
+            <button class="tab active" data-tab="one" role="tab">Studio North</button>
+            <button class="tab" data-tab="two" role="tab">Openlane</button>
+            <button class="tab" data-tab="three" role="tab">Freelance</button>
+          </div>
+          <div class="tab-panels">
+            <article class="panel active" data-panel="one" role="tabpanel">
+              <h4>Recent Graduate <span>@ Queens College</span></h4>
+              <p class="muted">Dec 2024</p>
+              <ul>
+                <li>Completed coursework in web development, systems, and UI-focused projects.</li>
+                <li>Built personal apps to practice modern React patterns and data flows.</li>
+                <li>Focused on accessibility, performance, and clean design systems.</li>
+              </ul>
+            </article>
+            <article class="panel" data-panel="two" role="tabpanel">
+              <h4>Independent Projects <span>@ Self‑Directed</span></h4>
+              <p class="muted">2023 - Present</p>
+              <ul>
+                <li>Designing and shipping portfolio‑grade projects with real APIs.</li>
+                <li>Exploring full‑stack patterns with Next.js and PostgreSQL.</li>
+                <li>Improving UI polish through animation and responsive design.</li>
+              </ul>
+            </article>
+            <article class="panel" data-panel="three" role="tabpanel">
+              <h4>Open to Roles <span>@ Anywhere</span></h4>
+              <p class="muted">Now</p>
+              <ul>
+                <li>Actively looking for frontend or full‑stack roles.</li>
+                <li>Open to internships, apprenticeships, or junior positions.</li>
+                <li>Available for collaboration and contract projects.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section reveal">
+        <div class="section-title">
+          <span class="section-count">03.</span>
+          <h3>Featured Work</h3>
+          <span class="section-line"></span>
+        </div>
+        <div class="featured">
+          <article class="featured-item">
+            <div class="featured-image">
+              <span>Project Visual</span>
+            </div>
+            <div class="featured-content">
+              <p class="eyebrow">Featured Project</p>
+              <h4>Spotify Listening Room</h4>
+              <p>
+                A Spotify‑powered dashboard that shows top artists, recent tracks, and a now‑playing
+                view with shareable cards.
+              </p>
+              <ul class="chip-list">
+                <li>Next.js</li>
+                <li>Spotify API</li>
+                <li>Auth</li>
+              </ul>
+              <div class="links">
+                <a href="#">Live</a>
+                <a href="#">Case study</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-item reverse">
+            <div class="featured-image">
+              <span>Project Visual</span>
+            </div>
+            <div class="featured-content">
+              <p class="eyebrow">Featured Project</p>
+              <h4>Job Tracker</h4>
+              <p>
+                A clean dashboard to track applications, follow‑ups, and progress across roles.
+              </p>
+              <ul class="chip-list">
+                <li>Next.js</li>
+                <li>PostgreSQL</li>
+                <li>Charts</li>
+              </ul>
+              <div class="links">
+                <a href="#">Live</a>
+                <a href="#">Case study</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section reveal">
+        <div class="section-title">
+          <span class="section-count">04.</span>
+          <h3>Other Projects</h3>
+          <span class="section-line"></span>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <h4>Playlist Curator</h4>
+            <p>Build and export custom playlists with Spotify search filters.</p>
+            <div class="meta">Next.js · Spotify API</div>
+          </article>
+          <article class="project-card">
+            <h4>Finance Snapshot</h4>
+            <p>Upload CSV statements and visualize spending trends.</p>
+            <div class="meta">React · Charts</div>
+          </article>
+          <article class="project-card">
+            <h4>Horizon</h4>
+            <p>Interactive landing page with custom motion and scroll reveals.</p>
+            <div class="meta">HTML · CSS · JS</div>
+          </article>
+          <article class="project-card">
+            <h4>Habit Grid</h4>
+            <p>Streak tracker with a minimalist calendar view.</p>
+            <div class="meta">Next.js · Prisma</div>
+          </article>
+          <article class="project-card">
+            <h4>Portfolio Reload</h4>
+            <p>Single‑page portfolio with animated intro and scroll reveals.</p>
+            <div class="meta">HTML · CSS · JS</div>
+          </article>
+          <article class="project-card">
+            <h4>Study Planner</h4>
+            <p>Task planning workspace with focus modes and sessions.</p>
+            <div class="meta">Next.js · Supabase</div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact reveal">
+        <div class="section-title">
+          <span class="section-count">05.</span>
+          <h3>Contact</h3>
+          <span class="section-line"></span>
+        </div>
+        <h2>Let’s build something together.</h2>
+        <p>
+          I am open to full‑time roles, internships, and collaborations. If you have a role in
+          mind or want to build something together, drop a note.
+        </p>
+        <a class="btn" href="mailto:hello@nicktsang.com">Say hello</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Designed and built by Nick Tsang. Inspired by modern portfolio patterns.</p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
